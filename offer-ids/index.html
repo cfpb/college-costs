@@ -121,7 +121,7 @@ def create_hash(value):
 If run again, even with the same input value, it would generate a new unique ID, because a new timestamp is used in creating each hash.</p>
 <p>The school could then keep a record of the ID and the student it is for, and use it in the student's disclosure URL as spelled out in our <a href="https://cfpb.github.io/college-costs/url-spec/">URL specification</a>.</p>
 <h2 id="a-helper-script">A helper script</h2>
-<p>The hashing function above is part of an offer-generating script that is <a href="http://files.consumerfinance.gov.s3.amazonaws.com/pb/paying_for_college/scripts/create_offer_ids.py">available for download</a>. When run from a shell command line, the script can be used to create a single ID or a whole batch of IDs, and the result can be saved as a spreadsheet.</p>
+<p>The hashing function above is part of an offer-generating script that is <a href="https://files.consumerfinance.gov/pb/paying_for_college/scripts/create_offer_ids.py">available for download</a>. When run from a shell command line, the script can be used to create a single ID or a whole batch of IDs, and the result can be saved as a spreadsheet.</p>
 <p>The command to use the script takes this form:</p>
 <pre><code>python create_offer_ids.py &quot;VALUE&quot; [--number N] [--csv]
 </code></pre>
